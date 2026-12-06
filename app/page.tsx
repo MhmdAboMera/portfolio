@@ -1,5 +1,8 @@
 import About from "@/components/About";
 import Contact from "@/components/Contact";
+import Education from "@/components/Education";
+import Experience from "@/components/Experience";
+import ERP from "@/components/ERP";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Projects from "@/components/Projects";
@@ -15,6 +18,9 @@ export default function Home() {
         <FloatingNav navItems={navItems} />
         <Hero />
         <About />
+        <Experience />
+        <ERP />
+        <Education />
         <Skills />
         <Projects />
         {/* <Testimonials /> */}

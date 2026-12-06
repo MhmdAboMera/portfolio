@@ -10,7 +10,7 @@ import { cvUrl } from "@/data";
 
 const Hero = () => {
   return (
-    <div className="pb-20 pt-36">
+    <div className="md:pb-20 md:pt-36">
       <div>
         <Spotlight
           className="-top-[1200px] left-0 md:left-[16%] md:-top-[15%]"
@@ -35,7 +35,7 @@ const Hero = () => {
           />
           <TextGenerateEffect
             words="First impressions last so make it count"
-            className="text-center text-[40px] md:text-5xl lg:text-7xl max-w-[800px] font-extrabold"
+            className="text-center text-xl md:text-5xl lg:text-7xl max-w-[800px] font-extrabold"
           />
           <FadeText
             className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl"

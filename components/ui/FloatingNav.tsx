@@ -55,7 +55,7 @@ export const FloatingNav = ({
           duration: 0.2,
         }}
         className={cn(
-          "flex max-w-fit md:min-w-[70vw] lg:min-w-fit fixed z-[5000] top-10 inset-x-0 mx-auto px-10 py-5 !rounded-full border border-black/.1 shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] items-center justify-center space-x-4",
+          "flex max-w-fit md:min-w-[70vw] lg:min-w-fit fixed z-[5000] top-4 sm:top-10 inset-x-0 mx-auto px-4 sm:px-10 py-3 sm:py-5 max-w-[calc(100vw-1rem)] overflow-x-auto !rounded-full border border-black/.1 shadow-[0px_2px_3px_-1px_rgba(0,0,0,0.1),0px_1px_0px_0px_rgba(25,28,33,0.02),0px_0px_0px_1px_rgba(25,28,33,0.08)] items-center justify-start min-[360px]:justify-center space-x-3 min-[360px]:space-x-4 [&>a]:py-1 [scrollbar-width:none]",
           className
         )}
         style={{
@@ -82,7 +82,7 @@ export const FloatingNav = ({
               )}
             >
               <span className="block sm:hidden">{navItem.icon}</span>
-              <span className=" text-sm !cursor-pointer">{navItem.name}</span>
+              <span className="text-[13px] sm:text-sm !cursor-pointer whitespace-nowrap">{navItem.name}</span>
             </Link>
           )
         )}

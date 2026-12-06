@@ -1,12 +1,12 @@
 import { FaArrowRight, FaLocationArrow } from "react-icons/fa6";
 import MagicButton from "./ui/MagicButton";
-import { socialMedia } from "@/data";
+import { contactInfo, socialMedia } from "@/data";
 import Link from "next/link";
 
 function Footer() {
   return (
-    <div className="relative flex mt-14 h-[500px] w-full flex-col items-center justify-center !overflow-hidden rounded-lg md:shadow-xl">
-      <footer className="w-full pt-20 pb-10 container z-10" id="contact">
+    <div className="relative flex mt-14 min-h-[500px] w-full flex-col items-center justify-center !overflow-hidden rounded-lg md:shadow-xl">
+      <footer className="w-full pt-20 pb-10 container z-10">
         <div className="flex flex-col items-center">
           <h1 className="heading lg:max-w-[45vw]">
             Ready to take <span className="text-purple">your</span> digital
@@ -16,7 +16,7 @@ function Footer() {
             Reach out to me today and let&apos;s discuss how I can help you
             achieve your goals.
           </p>
-          <a href="mailto:abommohammed864@gmail.com">
+          <a href={`mailto:${contactInfo.email}`}>
             <MagicButton
               title="Let's get in touch"
               icon={<FaLocationArrow />}
@@ -32,7 +32,7 @@ function Footer() {
             </span>
           </p>
 
-          <div className="flex items-center md:gap-3 gap-6">
+          <div className="flex items-center gap-3">
             {socialMedia.map((info) => (
               <Link
                 href={info.link}

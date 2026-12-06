@@ -1,28 +1,36 @@
-import { skills } from "@/data";
+import { skillCategories } from "@/data";
 import { GradualSpacing } from "./ui/GradualSpacing";
-import { BorderBeam } from "./ui/BorderBeam";
 
 function Skills() {
   return (
-    <div id="skills">
+    <section id="skills">
       <div className="container">
-        <GradualSpacing text="My Skills" className="py-10" />
-        <div className="flex gap-x-5 gap-y-10 flex-wrap sm:gap-x-10 sm:gap-y-14 py-5">
-          {skills.map((skill, i) => (
+        <GradualSpacing text="My Skills" className="py-6 sm:py-10" />
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 py-5">
+          {skillCategories.map((category) => (
             <div
-              key={i}
-              className="font-cairo bg-[#0E162B] min-w-[35vw] sm:min-w-52 flex-1 relative z-10 flex flex-col items-center justify-center p-5 rounded-sm h-28 text-center border border-transparent hover:border-[#1F2937] border-opacity-50 transition !duration-100"
+              key={category.title}
+              className="font-cairo bg-[#0E162B] rounded-lg p-6 border border-[#1F2937] hover:border-[#A07CFE] transition-colors duration-200"
             >
-              <BorderBeam size={80} duration={7} delay={9} />
-              <span className="absolute -top-8 !size-16 flex justify-center items-center text-[40px] p-2 rounded-full ">
-                {skill.icon}
-              </span>
-              <span className="text-md sm:!text-xl pt-2">{skill.text}</span>
+              <h3 className="text-lg sm:text-xl font-bold text-[#A07CFE] mb-4">
+                {category.title}
+              </h3>
+              <ul className="flex flex-wrap gap-3">
+                {category.skills.map((skill) => (
+                  <li
+                    key={skill.text}
+                    className="flex items-center gap-2 bg-black-100 border border-[#1F2937] rounded-full px-4 py-2 text-sm sm:text-base"
+                  >
+                    <span className="text-xl sm:text-2xl">{skill.icon}</span>
+                    {skill.text}
+                  </li>
+                ))}
+              </ul>
             </div>
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }
 export default Skills;

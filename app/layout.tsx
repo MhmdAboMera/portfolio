@@ -9,20 +9,34 @@ const cairo = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Mohamed Abo Mera's Portfolio",
-  description: "a portfolio website for Mohamed Abo Mera",
+  title: "Mohamed Abo Mera | Front-End Developer (React & Next.js)",
+  description:
+    "Mohamed Abo Mera is a Front-End Developer specialising in React, Next.js and TypeScript, with 3+ years of experience building fast, responsive websites, dashboards and Salla & Zid storefronts. ITI-certified.",
   icons: ["/favicon.ico"],
+  metadataBase: new URL("https://abomera-portfolio.vercel.app"),
+  authors: [{ name: "Mohamed Abo Mera" }],
   keywords: [
-    "portfolio",
-    "web developer",
     "Mohamed Abo Mera",
-    "Mohamed Abo Mera's Portfolio",
-    "Frontend Developer",
+    "Front-End Developer",
     "React Developer",
     "Next.js Developer",
-    "3lwa88",
-    "an agilest, Front-End Developer with experience in designing and developing scalable websites and dashboards to support the digital growth of leading brands in Egypt, Turkey, and currently Saudi Arabia. Skilled in creating dynamic, responsive user interfaces with a focus on performance optimization and user-centered designs that enhance engagement and achieve business goals.",
+    "TypeScript",
+    "Web Developer",
+    "Portfolio",
+    "ERP Developer",
+    "Enterprise Web Applications",
+    "Salla Developer",
+    "Zid Developer",
+    "Saudi Arabia",
+    "Egypt",
   ],
+  openGraph: {
+    title: "Mohamed Abo Mera | Front-End Developer",
+    description:
+      "React & Next.js developer building fast, responsive websites and dashboards. See my projects and get in touch.",
+    type: "website",
+    images: ["/mhmd.jpeg"],
+  },
 };
 
 export default function RootLayout({
@@ -32,7 +46,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
-      <body className={` ${cairo.variable} antialiased`}>
+      <body
+        className={` ${cairo.variable} antialiased`}
+        suppressHydrationWarning
+      >
         <ScrollUp />
         {children}
       </body>

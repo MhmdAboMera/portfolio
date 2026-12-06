@@ -6,33 +6,38 @@ import { aboutData } from "@/data";
 function About() {
   return (
     <section id="about">
-      <div className="flex flex-col items-center justify-center w-full py-20 container">
+      <div className="flex flex-col items-center justify-center w-full sm:py-20 container">
         <GradualSpacing text="About Me" />
         <ShineBorder
           className="relative w-full flex-col overflow-hidden rounded-lg border !bg-[#020617] md:shadow-xl p-5 sm:p-10"
           color={["#A07CFE", "#FE8FB5", "#FFBE7B"]}
         >
           <div className="flex gap-x-10 gap-y-5 flex-col items-center md:items-start text-center md:text-start md:flex-row w-full font-cairo">
-            <div className="rounded-full overflow-hidden size-32 sm:!size-60">
+            <div className="overflow-hidden w-[7rem] md:w-[14rem] h-full ">
               <Image
-                src="/mhmd.jpg"
+                src="/mhmd.jpeg"
                 alt="Mohamed Abo Mera"
                 width={400}
                 height={400}
-                className="rounded-full w-full object-cover"
+                className="w-full object-cover"
                 priority
               />
             </div>
             <div className="!leading-relaxed text-sm md:text-lg flex-1 text-start">
               <p>
-                I am Front-End developer with solid knowledge and experience in HTML, CSS, JavaScript, jQuery,
-                Bootstrap, Tailwind, React, and Redux. Currently working as a Front-End Developer, I am passionate
-                about creating user-friendly and efficient web applications. I aim to contribute to the success of my
-                future employers and further develop my skills in a dynamic work environment. I am actively seeking a
-                better opportunity to advance my career and make significant contributions to a forward-thinking
-                company.
+                I&apos;m a Front-End Developer with 3+ years of experience. I build fast, responsive and
+                user-focused websites and dashboards for brands in Egypt,
+                Turkey and Saudi Arabia. I work daily with React, Next.js and
+                TypeScript, and I also deliver full corporate and e-commerce
+                websites with admin dashboards using PHP and MySQL, experience on a large-scale enterprise ERP system, as well as custom stores and themes on the Salla and Zid e-commerce platforms.
               </p>
-              <div className="flex flex-col md:flex-row flex-wrap gap-10 mt-5 w-full justify-between">
+              <p className="mt-4">
+                I care about clean code, performance, SEO and pixel-accurate
+                UI, and I build multi-language (Arabic / RTL) experiences that
+                turn visitors into customers. I&apos;m open to new
+                opportunities, so let&apos;s build something great together.
+              </p>
+              <div className="grid grid-cols-3 gap-3 md:flex md:flex-row md:flex-wrap md:gap-10 mt-6 w-full justify-between">
                 {aboutData.map((item, i) => (
                   <div
                     key={i}
@@ -41,7 +46,7 @@ function About() {
                     <span className="text-3xl font-bold text-black dark:text-white">
                       +{item.number}
                     </span>
-                    <span className="text-sm md:text-md text-gray-600 dark:text-gray-400">
+                    <span className="text-xs sm:text-sm md:text-md text-center text-gray-600 dark:text-gray-400">
                       {item.text}
                     </span>
                   </div>
