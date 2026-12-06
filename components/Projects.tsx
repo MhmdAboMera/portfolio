@@ -12,14 +12,14 @@ import MagicButton from "./ui/MagicButton";
 
 type Project = (typeof projects)[number];
 
-const FILTERS = ["All", "Zid Stores", "React Apps", "Websites"] as const;
+const FILTERS = ["All", "Zid Stores with React", "React Apps", "Websites"] as const;
 type Filter = (typeof FILTERS)[number];
 
 const PAGE_SIZE = 6;
 
 function getCategory(project: Project): Exclude<Filter, "All"> {
   const icons = project.iconsList ?? [];
-  if (icons.includes("/shadcn.svg")) return "Zid Stores";
+  if (icons.includes("/shadcn.svg")) return "Zid Stores with React";
   if (icons.includes("/react.svg")) return "React Apps";
   return "Websites";
 }
@@ -46,7 +46,7 @@ function ProjectCard({ project }: { project: Project }) {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0E162B] via-transparent to-transparent opacity-70" />
         <span className="absolute left-3 top-3 rounded-full border border-white/10 bg-black/60 px-3 py-1 text-xs font-medium uppercase tracking-wider text-[#CBACF9] backdrop-blur">
-          {category === "Zid Stores" ? "Zid Store" : category === "React Apps" ? "React App" : "Website"}
+          {category === "Zid Stores with React" ? "Zid Store" : category === "React Apps" ? "React App" : "Website"}
         </span>
       </div>
 
@@ -101,7 +101,7 @@ function Projects() {
   const counts = useMemo(() => {
     const c: Record<Filter, number> = {
       All: projects.length,
-      "Zid Stores": 0,
+      "Zid Stores with React": 0,
       "React Apps": 0,
       Websites: 0,
     };

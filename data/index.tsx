@@ -59,7 +59,7 @@ import {
 } from "react-icons/si";
 import { z } from "zod";
 
-export const cvUrl = "https://drive.google.com/file/d/1I5AsSB1T-l2O_a8YC5vSdwZ_ipJKMdc4/view";
+export const cvUrl = "https://drive.google.com/file/d/1174eqUMiWRAFBzP2CLJMbKV_Ik9TDUpL/view?usp=drive_link";
 
 export const reviews = [
   {
